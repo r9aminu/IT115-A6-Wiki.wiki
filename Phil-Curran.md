@@ -1,1 +1,1 @@
-Phil's page: placeholder.
+Phil will write about the MERN stack.
