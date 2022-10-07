@@ -1,1 +1,1 @@
-Yuki Hirate
+MERN stack
