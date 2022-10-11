@@ -2,6 +2,7 @@
 
 MEAN
 * JavaScript Wikipedia Page. [JavaScript](https://en.wikipedia.org/wiki/JavaScript). Retrieved Oct 9, 2022.
+* Webimages. [Webimages](https://webimages.mongodb.com/_com_assets/cms/mean-stack-0qy07j83ah.png?auto=format%2Ccompress). Retrieved Oct 9, 2022.
 ***
 
 MERN
