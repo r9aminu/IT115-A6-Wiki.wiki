@@ -13,7 +13,7 @@ LAMP
 * Open Source. [Open Source](https://phoenixnap.com/glossary/what-is-open-source). Retrieved Oct 9, 2022.
 * Apache. [Apcache](https://phoenixnap.com/glossary/what-is-apache). Retrieved Oct 9, 2022.
 * Phoenixnap. [Phoenixnap](https://phoenixnap.com/kb/what-is-a-relational-database). Retrieved Oct 9, 2022.
-* Lamp Architecture. [Lamp Architecture](https://1.cms.s81c.com/sites/default/files/2018-09-12/lamp-stack-architecture.png)
+* Lamp Architecture. [Lamp Architecture](https://1.cms.s81c.com/sites/default/files/2018-09-12/lamp-stack-architecture.png). Retrieved Oct 9, 2022.
 ***
 
 Flutter
