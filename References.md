@@ -31,7 +31,5 @@ Flutter
 * Medium chart. [Medium](https://miro.medium.com/max/1400/0*xgi_wp0sP8T7ocwY). Retrieved Oct 8, 2022.
 ***
 
-[Table Of Contents](https://github.com/r9aminu/IT115-A6-Wiki/wiki/Table-Of-Contents)
-
 [Home](https://github.com/r9aminu/IT115-A6-Wiki/wiki)
 
