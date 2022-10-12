@@ -8,13 +8,6 @@ A technology stack (or stack) is a group of computer software that serve as a to
 #### How Do You Choose a Stack
 The stack you choose depends on several factors: the application's purpose, most used device for application, data size, update frequency, cloud-based or local, etc.
 
-#### What Are Some Popular Stacks
-* [MEAN](https://github.com/r9aminu/IT115-A6-Wiki/wiki/.Yuki-Hirate) (MongoDB, Express.js, AngularJS, and Node.js)
-* [MERN](https://github.com/r9aminu/IT115-A6-Wiki/wiki/.Phil-Curran) (MongoDB, ExpressJS, ReactJS, NodeJS) 
-* [LAMP](https://github.com/r9aminu/IT115-A6-Wiki/wiki/.Etsegenet-Alamerew) (Linux, Apache, MySQL, and PHP)
-* [Flutter For Web](https://github.com/r9aminu/IT115-A6-Wiki/wiki/.Aminu-Abubakar)
-
-
 
 [Table Of Contents](https://github.com/r9aminu/IT115-A6-Wiki/wiki/Table-Of-Contents)
 
