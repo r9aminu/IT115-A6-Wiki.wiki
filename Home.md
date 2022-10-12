@@ -8,7 +8,12 @@ A technology stack (or stack) is a group of computer software that serve as a to
 #### How Do You Choose a Stack
 The stack you choose depends on several factors: the application's purpose, most used device for application, data size, update frequency, cloud-based or local, etc.
 
+#### Table Of Contents
 
-[Table Of Contents](https://github.com/r9aminu/IT115-A6-Wiki/wiki/Table-Of-Contents)
-
-[Contact Information](https://github.com/r9aminu/IT115-A6-Wiki/wiki/Contact-Information)
+1.  [Home](https://github.com/r9aminu/IT115-A6-Wiki/wiki)
+2.  [Flutter For Web](https://github.com/r9aminu/IT115-A6-Wiki/wiki/Flutter-For-Web) - By: Aminu Abubakar
+3.  [The LAMP Stack](https://github.com/r9aminu/IT115-A6-Wiki/wiki/LAMP-Stack) - By: Etsegenet Alamerew
+4.  [The MERN Stack](https://github.com/r9aminu/IT115-A6-Wiki/wiki/MERN-Stack) - By: Phil Curran
+5.  [The MEAN Stack](https://github.com/r9aminu/IT115-A6-Wiki/wiki/MEAN-Stack) - By: Yuki Hirate
+6.  [Contact Information](https://github.com/r9aminu/IT115-A6-Wiki/wiki/Contact-Information)
+7.  [References](https://github.com/r9aminu/IT115-A6-Wiki/wiki/References)
