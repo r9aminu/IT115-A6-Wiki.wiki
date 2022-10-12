@@ -25,3 +25,5 @@ React is used for the front-end, Express and Node function as the back-end, and 
 1. MongoDB. (n.d.). What Is The MERN Stack? Introduction & Examples. Retrieved October 11, 2022, from [https://www.mongodb.com/mern-stack](https://www.mongodb.com/mern-stack)
 
 2. Tyagi, D. (2021, December 15). Why choose MERN stack? - Aeologic. Medium. Retrieved October 11, 2022, from [https://medium.com/aeologic/why-choose-mern-stack-323b4d95e4ea](https://medium.com/aeologic/why-choose-mern-stack-323b4d95e4ea)
+
+[Home](https://github.com/r9aminu/IT115-A6-Wiki/wiki)
