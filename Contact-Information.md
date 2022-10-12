@@ -1,7 +1,7 @@
 1. Aminu Abubakar: [contact](github.com/r9aminu).
-1. Etsegenet Alamerew: Contact.
-1. Phil Curran: Conatact.
-1. Yuki Hirate: Contact.
+1. Etsegenet Alamerew: [contact](github.com/alamerewetsegenet).
+1. Phil Curran: [contact](github.com/phil-curran).
+1. Yuki Hirate: [contact](github.com/gadenninnsui).
 
 [Table Of Contents](https://github.com/r9aminu/IT115-A6-Wiki/wiki/Table-Of-Contents)
 
