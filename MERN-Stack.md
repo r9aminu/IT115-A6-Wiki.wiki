@@ -1,4 +1,3 @@
-# MERN Stack
 By: Phil Curran
 
 The MERN stack is a development approach that makes use of four popular technologies: <sup>1</sup>
