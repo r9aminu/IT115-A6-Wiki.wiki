@@ -1,5 +1,6 @@
 
-**# **What is LAMP Stack?
+# What is LAMP Stack?
+
 The LAMP stack is a popular [open-source solution stack](https://phoenixnap.com/glossary/what-is-open-source) used primarily in web development.
 
 ****## What is LAMP Stack Used for?
