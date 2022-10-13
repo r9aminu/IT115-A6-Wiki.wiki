@@ -1,27 +1,27 @@
 
-# **What is LAMP Stack?**
+****# What is LAMP Stack?
 The LAMP stack is a popular [open-source solution stack](https://phoenixnap.com/glossary/what-is-open-source) used primarily in web development.
 
 ## What is LAMP Stack Used for?
 LAMP stack is used for building and delivering web-based applications. Its flexibility and efficiency allow smaller developers to compete with commercial software development solutions.
 
-**Advantages and Disadvantages of LAMP Stack**
+****### Advantages and Disadvantages of LAMP Stack**
 
-**Advantages**
+****### Advantages
 1. LAMP is open source. The [software's source code](https://phoenixnap.com/glossary/what-is-source-code) is shared and available for people to make 
    changes and improvements, enhancing its overall performance.
 2. It is easily customizable. Users can replace every component with another open-source solution to suit the particular application's needs.
 3. It is easy to find support due to the size of the LAMP community.
 4. It is a mature stack that is easy to set up.
 
-**Disadvantages**
+****### Disadvantages
 
 1. It does not support operating systems other than Linux.
 2. The relational property of MySQL makes the entire LAMP stack less efficient and flexible than its competitors, who use non-relational solutions.
 3. Apache can run into performance problems under heavy workloads.
 4. Switching between coding in Python and PHP on the server-side and using JavaScript on the client side can disrupt the development workflow.
 
-# LAMP architecture
+****### LAMP architecture
 
 ![LAMP architecture](https://1.cms.s81c.com/sites/default/files/2018-09-12/lamp-stack-architecture.png)
 LAMP has classic layered architecture, with Linux at the lowest level. The next layer is Apache and MySQL, followed by PHP. Although PHP is nominally at the top or presentation layer, the PHP component sits inside Apache.
